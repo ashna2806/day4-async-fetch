@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>GitHub Profile Fetcher</title>
+    <style>
+    body{
+        background-color: rgba(33, 34, 35, 0.612);
+        background-image: url('Logo.png');
+        background-repeat: no-repeat;
+        background-position: center;
+        background-size: 500px;
+    }
+    h1{
+        color: rgb(17, 18, 18);
+    }
+    button{
+        padding: 8px 12px;
+        border-radius: 5px;
+        border: 1px solid rgb(36, 35, 35);
+        cursor: pointer;
+    }
+    input{
+        padding: 8px;
+        border-radius: 5px;
+        border: 1px solid rgb(31, 29, 29);
+    }
+    .frame {
+    align-items: center;
+    text-align: center;
+    background-color: rgb(205, 235, 249);    
+    border: 2px solid black;
+    padding: 80px;
+    width: 400px;
+    margin-top: 6%;
+    border-radius: 10px;
+}
+</style>
+</head>
+
+<center><body>
+    <div class="frame">
+    <img src="Logo.png" alt="logo" width="200">
+    <br>
+    <br>
+
+    <h1>GitHub Profile Fetcher</h1>
+    <br>
+    <form id="form">
+    <input type="text" id="username" placeholder="Enter GitHub Username">
+    <button onclick="getProfile()">Search</button>
+</form>
+
+    <p id="status"></p>
+
+    <div id="profile"></div>
+   
+<script src="script.js"></script>
+</body> </center>
+</div>
+
+</html>
